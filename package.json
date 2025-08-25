@@ -1,0 +1,11 @@
+{
+  "devDependencies": {
+    "@cypress/grep": "^4.1.0",
+    "cypress": "^14.5.1",
+    "cypress-mochawesome-reporter": "^4.0.0"
+  },
+  "scripts": {
+    "cy:home": "cypress run --browser chrome",
+    "regression": "cypress run --env grepTags='@regression'"
+  }
+}
