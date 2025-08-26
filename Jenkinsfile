@@ -1,7 +1,7 @@
 pipeline {
     agent {
         docker {
-            image 'cypress/browsers:node-20.9.0-chrome-118.0.5993.70-1-ff-118.0.2'
+            image 'cypress/browsers:latest'
             args '--entrypoint='
         }
     }
