@@ -1,7 +1,7 @@
 pipeline {
     agent {
         docker {
-            image 'cypress/browsers:latest'
+            image 'cypress/browsers:node-20.9.0-chrome-118.0.5993.70-1-ff-118.0.2'
             args '--entrypoint='
         }
     }
@@ -12,6 +12,12 @@ pipeline {
     }
 
     stages {
+        stage('Install dependencies') {
+            steps {
+                sh 'npm ci'
+            }
+        }
+
         stage('Run Cypress tests') {
             steps {
                 script {
